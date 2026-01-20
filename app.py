@@ -5,7 +5,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder
 from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import RandomForestClassifier
-import unicodedata
+import unicodedata 
 
 st.set_page_config(page_title='Triagem Inteligente - PC Brasília', layout='centered')
 
